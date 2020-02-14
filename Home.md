@@ -1,1 +1,1 @@
-Welcome to the Copulas wiki!
+**Copulas** is a Python library for fitting and sampling multivariate continuous distributions using copula functions.
